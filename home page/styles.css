@@ -1,0 +1,15 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:20px;color:#222}
+h1{margin:0 0 10px}
+section{margin:20px 0;padding:10px;border:1px solid #ddd;border-radius:6px}
+.box{display:inline-block;padding:10px 15px;margin-right:8px;background:#f0f0f0;border-radius:4px}
+.fade-area img{display:block;margin:10px 0}
+.panel{padding:10px;background:#eef;border-radius:4px;margin-top:8px;display:none}
+#itemList{list-style:disc;margin-left:20px}
+.attr-controls img{display:block;margin:10px 0;width:150px;height:150px;object-fit:cover}
+#livePreview{background:#fafafa;padding:8px;border-radius:4px;margin-top:8px}
+.anim-box{width:60px;height:60px;background:#4CAF50;border-radius:6px;position:relative}
+.anim-controls button{margin-right:8px;margin-top:8px}
+.accordion{max-width:500px}
+.acc-item{border-bottom:1px solid #ddd}
+.acc-title{padding:10px;background:#f7f7f7;cursor:pointer}
+.acc-content{padding:10px;display:none;background:#fff}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>jQuery Assignment</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>jQuery Demo</h1>
+  <p id="student">Student: Your Full Name | Group: Your Group</p>
+</header>
+
+<section id="part1">
+  <h2>Part 1 — Selectors & CSS</h2>
+  <div class="box" id="box1">Box 1</div>
+  <div class="box" id="box2">Box 2</div>
+  <button id="changeText">Change Text</button>
+  <button id="styleBtn">Change Style</button>
+</section>
+
+<section id="part2">
+  <h2>Part 2 — Effects</h2>
+  <p id="para">This paragraph will hide/show</p>
+  <button id="hideBtn">Hide</button>
+  <button id="showBtn">Show</button>
+  <button id="toggleBtn">Toggle</button>
+
+  <div class="fade-area">
+    <img id="fadeImg" src="https://via.placeholder.com/200" alt="img">
+    <div>
+      <button id="fadeIn">Fade In</button>
+      <button id="fadeOut">Fade Out</button>
+      <button id="fadeToggle">Fade Toggle</button>
+    </div>
+  </div>
+
+  <div class="slide-panel">
+    <button id="slideToggleBtn">Toggle Panel</button>
+    <div id="panel" class="panel">This is a collapsible panel</div>
+  </div>
+</section>
+
+<section id="part3">
+  <h2>Part 3 — DOM Manipulation</h2>
+  <ul id="itemList">
+    <li>Item 1</li>
+    <li>Item 2</li>
+  </ul>
+  <button id="addItem">Add Item</button>
+  <button id="removeItem">Remove Item</button>
+
+  <div class="attr-controls">
+    <img id="changeableImg" src="https://via.placeholder.com/150/0000FF/FFFFFF?text=One" alt="change">
+    <button id="swapImg">Change Image</button>
+    <a id="dynamicLink" href="https://example.com" target="_blank">Example</a>
+    <button id="changeHref">Change Link</button>
+  </div>
+
+  <form id="userForm">
+    <input type="text" id="nameInput" placeholder="Name">
+    <input type="email" id="emailInput" placeholder="Email">
+  </form>
+  <div id="livePreview">
+    <p>Name: <span id="liveName"></span></p>
+    <p>Email: <span id="liveEmail"></span></p>
+  </div>
+</section>
+
+<section id="part4">
+  <h2>Part 4 — Animations</h2>
+  <div id="box" class="anim-box"></div>
+  <div class="anim-controls">
+    <button id="animateBasic">Basic Animate</button>
+    <button id="animateSeq">Sequential Animate</button>
+    <button id="animateCombo">Combined Animate</button>
+    <button id="resetBox">Reset</button>
+  </div>
+</section>
+
+<section id="part5">
+  <h2>Part 5 — Mini Project: Accordion Menu</h2>
+  <div class="accordion">
+    <div class="acc-item">
+      <div class="acc-title">Section 1</div>
+      <div class="acc-content">Content for section 1</div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-title">Section 2</div>
+      <div class="acc-content">Content for section 2</div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-title">Section 3</div>
+      <div class="acc-content">Content for section 3</div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
